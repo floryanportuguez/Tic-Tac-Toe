@@ -1,70 +1,62 @@
-# Getting Started with Create React App
+Tic-Tac-Toe 🐱
+Este es un juego de Tic-Tac-Toe (Gato) interactivo creado con React. Ofrece una experiencia de un solo jugador contra la computadora con varios niveles de dificultad (Fácil, Medio, Difícil) y un modo de dos jugadores.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Características
+Modos de juego:
 
-## Available Scripts
+Jugador vs. Computadora: Tres niveles de dificultad para desafiarte.
 
-In the project directory, you can run:
+Jugador vs. Amigo: Juega contra otra persona en el mismo dispositivo.
 
-### `npm start`
+Inteligencia Artificial:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Fácil: La computadora hace un movimiento aleatorio.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Medio: La computadora intenta ganar o bloquear tu victoria si es posible.
 
-### `npm test`
+Difícil: La computadora usa el algoritmo Minimax para tomar siempre el mejor movimiento posible.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Interfaz de Usuario:
 
-### `npm run build`
+Indicador de estado que muestra el turno actual, el ganador o si es un empate.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Marcadores visuales para la línea ganadora.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Botón para reiniciar el juego.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Tecnologías Utilizadas
+React: Para la interfaz de usuario y la lógica del juego.
 
-### `npm run eject`
+JavaScript (ES6+): Para la lógica del juego, incluyendo el algoritmo Minimax.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+CSS: Para estilizar el tablero y los elementos del juego.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Cómo empezar
+Para ejecutar este proyecto, sigue estos pasos:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Clona este repositorio en tu máquina local:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+git clone https://github.com/tu-usuario/nombre-del-repositorio.git
 
-## Learn More
+(Asegúrate de cambiar https://github.com/tu-usuario/nombre-del-repositorio.git por la URL de tu propio repositorio.)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Navega al directorio del proyecto:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+cd nombre-del-repositorio
 
-### Code Splitting
+Instala las dependencias:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+npm install
 
-### Analyzing the Bundle Size
+Inicia la aplicación en modo de desarrollo:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+npm start
 
-### Making a Progressive Web App
+Abre tu navegador y visita http://localhost:3000 para ver el juego.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Estructura del Proyecto
+src/App.js: El componente principal de React que contiene toda la lógica del juego, el estado y el renderizado.
 
-### Advanced Configuration
+src/App.css: Hoja de estilos para el diseño del juego.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+public/index.html: El archivo HTML principal.
